@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Silkscreen', monospace;
+  --font-body: 'Chakra Petch', system-ui, sans-serif;
+  --feria-wood: #5c3a21;
+  --feria-wood-dark: #331e10;
+  --feria-cream: #f5f1e1;
+  --feria-green: #2d8a4e;
+  --feria-teal: #2b8a8f;
+  --feria-gold: #f2b705;
+  --feria-red: #d93829;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-body);
+  background-color: #121814;
+  overscroll-behavior: none;
+}
+
+.font-pixel {
+  font-family: var(--font-display);
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp 16-bit wooden/painted feria panel border */
+.feria-panel {
+  background-color: #1b241e;
+  border: 3px solid #d4a84f;
+  box-shadow:
+    inset 0 0 0 2px #0d1410,
+    0 6px 0 #0b100d,
+    0 12px 28px rgba(0, 0, 0, 0.55);
+}
+
+.feria-card {
+  background-color: #212d25;
+  border: 2px solid #486351;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 4px 0 #0e1510;
+}
+
+.feria-btn-primary {
+  background-color: #2d8a4e;
+  border: 3px solid #f2b705;
+  color: #fffef5;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.25),
+    0 4px 0 #154526;
+  transition: transform 100ms ease, background-color 120ms ease;
+}
+
+.feria-btn-primary:hover:not(:disabled) {
+  background-color: #36a35c;
+  transform: translateY(-1px);
+}
+
+.feria-btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.15),
+    0 2px 0 #154526;
+}
+
+.feria-btn-secondary {
+  background-color: #25332a;
+  border: 2px solid #597a64;
+  color: #edf2e9;
+  box-shadow: 0 3px 0 #101812;
+  transition: transform 100ms ease, background-color 120ms ease, border-color 120ms ease;
+}
+
+.feria-btn-secondary:hover:not(:disabled) {
+  background-color: #304437;
+  border-color: #d4a84f;
+  transform: translateY(-1px);
+}
+
+.feria-btn-secondary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #101812;
+}
+
+.text-stroke {
+  text-shadow:
+    -2px -2px 0 #0b100d,
+    2px -2px 0 #0b100d,
+    -2px 2px 0 #0b100d,
+    2px 2px 0 #0b100d,
+    0 3px 0 #0b100d;
+}
+
+.text-stroke-sm {
+  text-shadow:
+    -1px -1px 0 #0b100d,
+    1px -1px 0 #0b100d,
+    -1px 1px 0 #0b100d,
+    1px 1px 0 #0b100d;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

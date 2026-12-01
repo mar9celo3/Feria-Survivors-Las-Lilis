@@ -1,0 +1,1232 @@
+Te propongo desarrollar **Feria Survivors: Las Lilis** como un videojuego *bullet heaven / survival roguelite*, inspirado en la fórmula adictiva de Vampire Survivors, pero con identidad visual, personajes, humor y ambientación propios de la feria libre de Valparaíso.
+
+La idea es que Google AI Studio no genere solamente una demostración visual, sino un videojuego funcional, con progresión, enemigos, armas evolutivas, jefes, mejoras permanentes y controles optimizados para teléfonos móviles.
+
+# **PROMPT MAESTRO — FERIA SURVIVORS: LAS LILIS**
+
+[Vampire Survivors studio says it couldn't find a 'non-predatory' mobile developer, so it did the job itself | PC Gamer](https://images.openai.com/static-rsc-4/Bn5pO8KURfvP7GiXF3fe7kG6R2ryr9MYMAWWfof3DFlgXwrd3Azdo7veMYj4mPV9fj1mC0s5Hm568VCajueHa1Xc1j-C29J-ha5qRvc4cJ8A0F-FimpHgtwJrLkmWjVQtiA7WjFC2Bzi-FWYhbI62TBWJh1dXYTAeIQYNLSuczo?purpose=inline)
+
+[Canvasvid — AI Explainer Video Generator | Make Explainer Videos in Minutes](https://images.openai.com/static-rsc-4/MC6fLwas9lcBlm7-6rGRO78jjWzyipz1L5Oa3vrIXQFEmD4JaE-pfbFiLGQiqJhHcZC-gUmY-Ixlut_3FxmHG6rya1YSq5PcdQJkn3OCqaDCIRttxulN9JqxN5vuUkeAYwEO1rhXnnX4quCiXgLIZbyR2H8dDNJThnrTGpkq4Vg?purpose=inline)
+
+[Atomicrops](https://images.openai.com/static-rsc-4/on-sAwOF6Ms1Fr6mxHj39VwmwH2axCHdA3CeSCRZkFZRncCbUEMULadYGwx3UMG_oVHeNZBxcAYOydZHBKx40ivVw_WD_L9dftM2BEpsp2yi1-6eiAER8AJ-mxfQ2zr_kTB26ihabzvPedeNbC2jaebGYaPqttYHv7rOC3o149g?purpose=inline)
+
+13
+
+# **FERIA SURVIVORS**
+
+**LAS LILIS — CAOS EN LA FERIA**
+
+Mobile First
+
+Pixel Art 16-bit
+
+Roguelite Survival
+
+Single Player
+
+Documento de especificaciones para Google AI Studio · Desarrollo web con Three.js
+
+A continuación tienes el prompt completo, preparado para copiar directamente en Google AI Studio.
+
+# PROYECTO: FERIA SURVIVORS – LAS LILIS
+
+## Videojuego 2D Survival Roguelite con estética Pixel Art 16-bit
+
+Actúa como un equipo profesional de desarrollo de videojuegos compuesto por:
+
+- Game Designer especializado en juegos roguelite y bullet heaven.
+- Programador experto en JavaScript y TypeScript.
+- Especialista en Phaser 3 y arquitectura de videojuegos 2D.
+- Artista especializado en Pixel Art de 16 bits.
+- Diseñador de interfaces y experiencia de usuario para videojuegos móviles.
+- Especialista en optimización de rendimiento para dispositivos Android y navegadores móviles.
+
+Tu misión es diseñar y desarrollar un videojuego COMPLETAMENTE FUNCIONAL llamado:
+
+**FERIA SURVIVORS: LAS LILIS – CAOS EN LA FERIA**
+
+El juego debe estar inspirado en la estructura de progresión, supervivencia, acumulación de enemigos, mejoras y evolución de armas de Vampire Survivors, pero debe contar con identidad visual, mecánicas, personajes, escenarios, enemigos, animaciones y contenido originales.
+
+No copies personajes, sprites, interfaces, sonidos ni recursos protegidos de otros videojuegos.
+
+El resultado debe ser un videojuego web jugable, divertido, adictivo, visualmente atractivo y optimizado principalmente para teléfonos móviles.
+
+---
+
+# 1. CONCEPTO GENERAL
+
+El jugador debe sobrevivir durante un domingo de máxima actividad en una feria libre de Valparaíso, Chile.
+
+La feria está completamente descontrolada.
+
+Cientos de clientes apurados recorren los pasillos, los carros de feria circulan sin control, las gaviotas atacan desde el cielo y diferentes personajes aparecen en oleadas cada vez más difíciles.
+
+El jugador controla a uno de los dos personajes principales:
+
+- Marcelo.
+- Lili.
+
+Ambos deben defender el puesto de verduras Las Lilis utilizando armas y habilidades inspiradas en verduras, frutas, elementos de la feria y música tropical.
+
+El objetivo es sobrevivir el mayor tiempo posible, derrotar enemigos, recoger monedas, subir de nivel, desbloquear armas y conseguir mejoras permanentes para convertir el pequeño puesto en la feria más poderosa de Valparaíso.
+
+La experiencia debe transmitir:
+
+- Caos divertido.
+- Humor chileno.
+- Progresión constante.
+- Sensación de poder creciente.
+- Enemigos numerosos.
+- Ataques espectaculares.
+- Recompensas frecuentes.
+- Partidas rápidas y rejugables.
+
+El jugador debe sentir que comienza siendo un feriante indefenso y termina convirtiéndose en una auténtica leyenda de la feria.
+
+# 2. TECNOLOGÍA Y ARQUITECTURA
+
+Desarrolla el juego utilizando:
+
+- HTML5.
+- CSS3.
+- JavaScript o TypeScript.
+- Phaser 3 como motor gráfico principal.
+- Canvas/WebGL mediante Phaser.
+- LocalStorage para guardar progreso.
+- Web Audio API para efectos y música.
+- Google Fonts únicamente para tipografías externas, si resulta necesario.
+
+No utilizar Three.js: el juego es completamente 2D y Phaser 3 es más apropiado para este tipo de experiencia.
+
+El proyecto debe funcionar directamente desde un navegador moderno.
+
+Debe poder publicarse en GitHub Pages, Netlify y otros servicios de alojamiento estático.
+
+No utilizar servidores backend ni requerir autenticación.
+
+Organiza el proyecto en módulos independientes:
+
+- BootScene.
+- PreloadScene.
+- MenuScene.
+- CharacterSelectScene.
+- GameScene.
+- LevelUpScene.
+- PauseScene.
+- GameOverScene.
+- UpgradeScene.
+
+Separar también:
+
+- PlayerController.
+- EnemyManager.
+- WeaponManager.
+- ProjectileManager.
+- ExperienceManager.
+- DropManager.
+- BossManager.
+- AudioManager.
+- SaveManager.
+- UIManager.
+
+Si el entorno solicita una aplicación de un solo archivo, concentra la implementación en un index.html autocontenido, conservando una arquitectura lógica organizada.
+
+IMPORTANTE: No entregar solamente pseudocódigo, documentación o una maqueta visual. Implementar un videojuego realmente jugable.
+
+# 3. DIRECCIÓN ARTÍSTICA
+
+## Estética gráfica
+
+Utilizar un estilo Pixel Art de 16 bits inspirado en las consolas SNES y Mega Drive.
+
+Características:
+
+- Sprites pixelados con buena resolución visual.
+- Personajes caricaturescos.
+- Animaciones fluidas.
+- Paleta de colores alegre y saturada.
+- Sombras pixeladas.
+- Efectos de partículas.
+- Explosiones coloridas.
+- Proyectiles reconocibles.
+- Escenarios con detalles ambientales.
+- Interfaz retro moderna.
+
+La cámara debe utilizar una perspectiva cenital (Top-Down), ligeramente elevada, permitiendo observar al personaje y a los enemigos desde arriba.
+
+Evitar gráficos excesivamente simples o elementos representados únicamente mediante círculos y cuadrados.
+
+Crear sprites originales mediante pixel art programático, Canvas o spritesheets generados.
+
+Si no existen imágenes externas, dibujar los elementos con Canvas y técnicas de pixel art, procurando que cada personaje tenga una silueta reconocible.
+
+## Escenario principal
+
+La acción transcurre en una feria libre inspirada en Valparaíso.
+
+El escenario debe incluir:
+
+- Puestos de verduras.
+- Cajones de madera.
+- Sacos de papas.
+- Cajas de tomates.
+- Montones de limones.
+- Toldos de colores.
+- Letreros de feria.
+- Carros de supermercado.
+- Pasillos estrechos.
+- Bolsas de compras.
+- Camiones de abastecimiento.
+- Cajas de frutas y verduras.
+
+Agregar elementos característicos de Valparaíso en el entorno, como cerros, casas de colores y referencias visuales al puerto en los límites del escenario.
+
+El puesto de Las Lilis debe ser un elemento visual importante y reconocible.
+
+El mapa debe ser suficientemente grande para permitir desplazamientos constantes y no sentirse como una pantalla estática.
+
+Implementar un sistema de cámara que siga suavemente al jugador.
+
+# 4. PERSONAJES JUGABLES
+
+Crear dos personajes seleccionables.
+
+## MARCELO – EL FERiante INCANSABLE
+
+Personaje masculino de aspecto caricaturesco, inspirado en la imagen de referencia que adjuntará el usuario.
+
+Características:
+
+- Apariencia simpática.
+- Vestimenta de feriante.
+- Animación de caminar.
+- Animación de recibir daño.
+- Animación de ataque.
+- Animación de victoria.
+- Animación de derrota.
+
+Habilidad pasiva:
+
+**Manos Rápidas**
+
+- +15% de velocidad de ataque.
+- +10% de velocidad de movimiento.
+
+Habilidad especial:
+
+**¡OFERTA IMPERDIBLE!**
+
+Marcelo grita una oferta irresistible que atrae a los enemigos cercanos y genera una explosión de verduras a su alrededor.
+
+Tiempo de reutilización: 35 segundos.
+
+## LILI – LA REINA DE LA FERIA
+
+Personaje femenino basado en la imagen de referencia que adjuntará el usuario.
+
+Características:
+
+- Apariencia caricaturesca.
+- Vestimenta de feriante.
+- Personalidad fuerte y simpática.
+- Animaciones expresivas.
+
+Habilidad pasiva:
+
+**Experiencia de Casera**
+
+- +20% de monedas obtenidas.
+- +10% de experiencia recogida.
+
+Habilidad especial:
+
+**¡CASERITOS, A COMPRAR!**
+
+Lili invoca una oleada de bolsas de compras que golpean y ralentizan a todos los enemigos cercanos.
+
+Tiempo de reutilización: 35 segundos.
+
+IMPORTANTE: Si el usuario adjunta imágenes de referencia, respetar sus características visuales y utilizarlas como base para los sprites pixel art. No sustituir los personajes por diseños genéricos.
+
+# 5. MECÁNICA PRINCIPAL
+
+El jugador debe sobrevivir durante una partida de aproximadamente 15 a 20 minutos.
+
+El personaje ataca automáticamente.
+
+El jugador solamente debe preocuparse de:
+
+- Moverse.
+- Esquivar enemigos.
+- Recoger experiencia.
+- Recoger monedas.
+- Elegir mejoras.
+- Activar habilidades especiales.
+- Sobrevivir a los jefes.
+
+El movimiento debe ser completamente libre en ocho direcciones.
+
+Implementar joystick virtual analógico para móviles.
+
+Los ataques deben activarse automáticamente según las armas desbloqueadas.
+
+No utilizar botones de ataque tradicionales.
+
+La dificultad debe aumentar progresivamente.
+
+Cada minuto deben aparecer enemigos más peligrosos y numerosos.
+
+La cantidad de enemigos en pantalla debe generar una sensación de caos controlado sin perjudicar el rendimiento.
+
+# 6. SISTEMA DE ARMAS
+
+Implementar un mínimo de 12 armas originales.
+
+Cada arma debe contar con:
+
+- Nivel.
+- Daño.
+- Velocidad de ataque.
+- Alcance.
+- Tiempo de reutilización.
+- Efectos visuales.
+- Posibilidades de evolución.
+
+## ARMAS PRINCIPALES
+
+### 1. RÁFAGA DE TOMATES
+
+Lanza tomates automáticamente hacia los enemigos cercanos.
+
+Efectos:
+
+- Proyectiles rojos.
+- Pequeñas explosiones.
+- Daño en área.
+
+Evolución: TORMENTA DE TOMATES.
+
+Dispara múltiples tomates explosivos en todas direcciones.
+
+### 2. ESCUDO DE LECHUGAS
+
+Varias hojas de lechuga giran alrededor del personaje.
+
+Efectos:
+
+- Protegen al jugador.
+- Dañan enemigos por contacto.
+- Rechazan enemigos cercanos.
+
+Evolución: FORTALEZA VERDE.
+
+Genera un anillo de enormes hojas que bloquea y daña a los enemigos.
+
+### 3. BOMBA DE AJO
+
+Lanza dientes de ajo que explotan después de un breve intervalo.
+
+Efectos:
+
+- Explosión radial.
+- Daño en área.
+- Posibilidad de envenenar enemigos.
+
+Evolución: APOCALIPSIS DE AJO.
+
+Genera explosiones consecutivas que contaminan temporalmente el terreno con una nube de ajo.
+
+### 4. LIMONES ÁCIDOS
+
+Lanza limones que rebotan entre enemigos.
+
+Efectos:
+
+- Rebotes.
+- Daño repetido.
+- Efecto ácido.
+
+Evolución: LLUVIA DE LIMONES.
+
+Una lluvia de limones cae sobre diferentes sectores de la pantalla.
+
+### 5. PAPA VOLADORA
+
+Invoca papas que orbitan alrededor del jugador y golpean enemigos.
+
+Evolución: METEORITO DE PAPA.
+
+Una enorme papa cae del cielo causando una explosión de gran tamaño.
+
+### 6. ZANAHORIA PERFORADORA
+
+Dispara zanahorias a gran velocidad en línea recta.
+
+Evolución: TALADRO NARANJA.
+
+Las zanahorias atraviesan grandes grupos de enemigos.
+
+### 7. PIMIENTÓN EXPLOSIVO
+
+Dispara pimentones de diferentes colores.
+
+Cada color tiene una propiedad:
+
+- Rojo: explosión.
+- Verde: ralentización.
+- Amarillo: electricidad.
+
+Evolución: TRICOLOR DESTRUCTIVO.
+
+Combina los tres efectos en un único ataque devastador.
+
+### 8. CILANTRO GIRATORIO
+
+Hojas de cilantro giran a gran velocidad alrededor del personaje.
+
+Evolución: HURACÁN VERDE.
+
+Un tornado vegetal persigue a los enemigos.
+
+### 9. CHAMPIÑÓN TÓXICO
+
+Lanza hongos que generan nubes venenosas.
+
+Evolución: BOSQUE VENENOSO.
+
+Genera varias zonas tóxicas persistentes.
+
+### 10. BRÓCOLI ARTILLERO
+
+Invoca pequeños proyectiles de brócoli que caen desde arriba.
+
+Evolución: LLUVIA DE BRÓCOLI.
+
+Una lluvia vegetal cubre una amplia zona.
+
+### 11. ALCACHOFA GIRATORIA
+
+Lanza alcachofas que se abren y cierran causando daño.
+
+Evolución: ALCACHOFA SUPERSÓNICA.
+
+Las alcachofas giran a enorme velocidad atravesando enemigos.
+
+### 12. BOLSA DE FERIA
+
+Lanza bolsas reutilizables que atrapan temporalmente a los enemigos.
+
+Evolución: TORMENTA DE BOLSAS.
+
+Una gran cantidad de bolsas atraviesa la pantalla.
+
+# 7. ATAQUE DEFINITIVO
+
+## ¡CUMBIA A TODO VOLUMEN!
+
+Esta debe ser una de las habilidades más espectaculares del juego.
+
+Al activarse:
+
+1. La pantalla se oscurece ligeramente.
+2. Aparece una animación musical alrededor del personaje.
+3. Se activan ondas de sonido de colores.
+4. Los enemigos cercanos quedan paralizados.
+5. Una gigantesca onda de energía musical recorre la pantalla.
+6. Todos los enemigos normales reciben daño masivo o son eliminados.
+
+Los jefes reciben daño considerable, pero no deben morir instantáneamente.
+
+Agregar notas musicales pixeladas, parlantes, ondas sonoras y efectos visuales sincronizados.
+
+El ataque debe tener un tiempo de reutilización prolongado.
+
+Debe sentirse como una recompensa espectacular para el jugador.
+
+# 8. SISTEMA DE ENEMIGOS
+
+Crear diferentes tipos de enemigos con comportamientos diferenciados.
+
+## ENEMIGOS NORMALES
+
+### Cliente Apurado
+
+- Velocidad alta.
+- Vida baja.
+- Persigue directamente al jugador.
+
+### Casero Desesperado
+
+- Velocidad media.
+- Vida media.
+- Se mueve de manera impredecible.
+
+### Carro Descontrolado
+
+- Carga en línea recta.
+- Gran daño por impacto.
+- Difícil de esquivar.
+
+### Gaviota Ladrona
+
+- Ataca desde el aire.
+- Se acerca rápidamente.
+- Puede robar temporalmente una cantidad de monedas.
+
+### Niño Corredor
+
+- Muy rápido.
+- Vida baja.
+- Realiza movimientos bruscos.
+
+### Feriante Rival
+
+- Lanza cajas de verduras.
+- Ataca a distancia.
+
+### Perro Callejero
+
+- Persigue al jugador en zigzag.
+- Velocidad elevada.
+
+### Cliente Regateador
+
+- Tiene mucha resistencia.
+- Reduce temporalmente la velocidad del personaje al acercarse.
+
+### Carro de Carga
+
+- Avanza lentamente.
+- Tiene mucha vida.
+- Empuja a otros enemigos.
+
+## JEFES
+
+Cada 5 minutos debe aparecer un jefe.
+
+### JEFE 1: LA GAVIOTA GIGANTE
+
+Una enorme gaviota que vuela sobre la feria y lanza proyectiles.
+
+Ataques:
+
+- Picotazos.
+- Bombardeo aéreo.
+- Vuelo rasante.
+
+### JEFE 2: EL CARRO DEL CAOS
+
+Un enorme carro de feria fuera de control.
+
+Ataques:
+
+- Carga frontal.
+- Giro circular.
+- Invocación de carros pequeños.
+
+### JEFE 3: EL CLIENTE DEL DOMINGO
+
+Un cliente gigantesco que quiere comprar toda la mercadería.
+
+Ataques:
+
+- Pisotones.
+- Lanzamiento de bolsas.
+- Invocación de clientes apurados.
+
+### JEFE FINAL: EL REY DEL REGATEO
+
+Un enemigo gigantesco y caricaturesco que representa el desafío máximo de la feria.
+
+Debe tener:
+
+- Barra de vida propia.
+- Varias fases.
+- Ataques especiales.
+- Animaciones de transición.
+- Una recompensa importante al derrotarlo.
+
+# 9. SISTEMA DE EXPERIENCIA Y SUBIDA DE NIVEL
+
+Cada enemigo derrotado puede soltar pequeños cristales de experiencia.
+
+El jugador debe recogerlos acercándose.
+
+Al reunir suficiente experiencia, sube de nivel.
+
+Cada subida de nivel pausa automáticamente la partida y muestra tres o cuatro mejoras aleatorias.
+
+Las opciones deben aparecer en tarjetas visuales atractivas.
+
+Ejemplos:
+
+- +20% daño.
+- +15% velocidad de ataque.
+- +10% velocidad de movimiento.
+- +1 proyectil adicional.
+- +20% alcance.
+- +15% área de explosión.
+- +1 punto de armadura.
+- +10% recuperación de vida.
+- +15% probabilidad de crítico.
+- +20% experiencia obtenida.
+
+También pueden aparecer armas nuevas.
+
+El sistema debe impedir ofrecer repetidamente armas que ya hayan alcanzado su nivel máximo.
+
+Las mejoras deben ser comprensibles y visualmente atractivas.
+
+# 10. EVOLUCIÓN DE ARMAS
+
+Implementar un sistema de evolución.
+
+Cada arma puede alcanzar un nivel máximo de 8.
+
+Cuando el arma alcanza el nivel 8 y el jugador obtiene su objeto pasivo compatible, se desbloquea su evolución mediante un cofre especial.
+
+Ejemplos:
+
+- Ráfaga de Tomates + Guante de Feriante = Tormenta de Tomates.
+- Escudo de Lechugas + Delantal Reforzado = Fortaleza Verde.
+- Bomba de Ajo + Bolsa de Ajo Especial = Apocalipsis de Ajo.
+- Limones Ácidos + Menta Fresca = Lluvia de Limones.
+- Papa Voladora + Saco Reforzado = Meteorito de Papa.
+
+La evolución debe cambiar significativamente los efectos visuales, la potencia y el comportamiento del arma.
+
+# 11. OBJETOS PASIVOS
+
+Crear objetos que mejoren las estadísticas del personaje:
+
+- Delantal Reforzado: aumenta la armadura.
+- Zapatillas de Feriante: aumenta la velocidad.
+- Guantes de Carga: aumenta el daño.
+- Bolsa Grande: aumenta la capacidad de recolección.
+- Termo de Té: recupera vida progresivamente.
+- Parlante Portátil: potencia los ataques musicales.
+- Monedero de Lili: aumenta las monedas.
+- Cajón de Madera: aumenta la resistencia.
+
+# 12. SISTEMA DE RECOMPENSAS Y PROGRESIÓN PERMANENTE
+
+Al finalizar una partida, el jugador recibe monedas de feria según:
+
+- Tiempo sobrevivido.
+- Enemigos derrotados.
+- Jefes derrotados.
+- Experiencia obtenida.
+- Cofres encontrados.
+
+Las monedas se utilizan en el menú de mejoras permanentes.
+
+Estas mejoras deben guardarse mediante LocalStorage.
+
+## ÁRBOL DE MEJORAS
+
+Crear un sistema visual de progresión con diferentes categorías:
+
+### RESISTENCIA
+
+- +Vida máxima.
+- +Regeneración.
+- +Armadura.
+- +Resistencia al daño.
+
+### ATAQUE
+
+- +Daño.
+- +Velocidad de ataque.
+- +Probabilidad crítica.
+- +Alcance.
+
+### MOVILIDAD
+
+- +Velocidad.
+- +Aceleración.
+- +Distancia de recolección.
+
+### ECONOMÍA
+
+- +Monedas obtenidas.
+- +Experiencia.
+- +Probabilidad de cofres.
+
+### HABILIDADES
+
+- Menor reutilización de habilidades.
+- Mayor daño de ataques especiales.
+- Mayor duración de efectos.
+
+Las mejoras deben tener varios niveles y costos progresivos.
+
+Guardar automáticamente el progreso después de cada compra.
+
+# 13. SISTEMA DE COFRES
+
+Los enemigos especiales y jefes pueden soltar cofres.
+
+Al recogerlos, mostrar una animación de apertura.
+
+Recompensas posibles:
+
+- Monedas.
+- Mejoras de armas.
+- Evoluciones.
+- Mejoras especiales.
+- Objetos pasivos.
+- Recompensas raras.
+
+Los cofres deben contar con diferentes niveles de rareza:
+
+- Común.
+- Poco común.
+- Épico.
+- Legendario.
+
+Los cofres legendarios deben incluir animaciones especiales.
+
+# 14. DISEÑO DE MAPA
+
+Crear un escenario principal llamado:
+
+**FERIA AVENIDA ARGENTINA – VALPARAÍSO**
+
+El mapa debe ser una representación ficticia y jugable de una feria libre inspirada en el entorno de Avenida Argentina.
+
+Incluir:
+
+- Pasillos de puestos.
+- Zona de verduras.
+- Zona de frutas.
+- Zona de abastecimiento.
+- Sector de carros.
+- Sector de carga.
+- Puesto central Las Lilis.
+
+El escenario debe tener obstáculos que afecten el desplazamiento y permitan generar situaciones tácticas.
+
+Los obstáculos deben ser sólidos, pero no bloquear completamente los pasillos.
+
+La cámara debe acompañar al personaje sin movimientos bruscos.
+
+El mundo debe ser considerablemente más grande que la pantalla.
+
+Implementar un sistema de generación de decoración repetible para evitar que el mapa se sienta vacío.
+
+# 15. CONTROLES PARA MÓVILES
+
+Diseñar una interfaz pensada principalmente para teléfonos Android.
+
+## JOYSTICK VIRTUAL
+
+Ubicación: esquina inferior izquierda.
+
+Características:
+
+- Joystick analógico.
+- Área táctil suficientemente grande.
+- Respuesta inmediata.
+- Movimiento en ocho direcciones.
+- Compatible con pantallas de diferentes tamaños.
+- No debe desaparecer mientras se utiliza.
+
+## BOTÓN DE HABILIDAD
+
+Ubicación: esquina inferior derecha.
+
+Permite activar la habilidad especial de Marcelo o Lili.
+
+Debe mostrar:
+
+- Icono.
+- Tiempo de reutilización.
+- Indicador visual de disponibilidad.
+- Animación cuando se puede utilizar.
+
+## BOTÓN DE PAUSA
+
+Ubicación: esquina superior derecha.
+
+Permite:
+
+- Continuar.
+- Reiniciar.
+- Configurar sonido.
+- Volver al menú.
+
+La interfaz debe evitar que los controles tapen al personaje o los enemigos.
+
+Implementar controles alternativos para teclado:
+
+- WASD.
+- Flechas direccionales.
+- Espacio para habilidad.
+- Escape para pausa.
+
+# 16. INTERFAZ DURANTE LA PARTIDA
+
+Diseñar una interfaz clara, compacta y atractiva.
+
+En la parte superior:
+
+- Nivel actual.
+- Barra de experiencia.
+- Tiempo sobrevivido.
+- Enemigos derrotados.
+- Monedas obtenidas.
+
+En una esquina:
+
+- Retrato del personaje.
+- Barra de vida.
+- Indicador de habilidad.
+
+En la parte inferior:
+
+- Armas adquiridas.
+- Niveles de armas.
+- Objetos pasivos.
+
+Mostrar mensajes breves de acontecimientos:
+
+- ¡NUEVA ARMA!
+- ¡EVOLUCIÓN DESBLOQUEADA!
+- ¡JEFE EN CAMINO!
+- ¡OLA DE CLIENTES!
+- ¡OFERTA IMPERDIBLE!
+- ¡CUMBIA ACTIVADA!
+
+# 17. DIFICULTAD Y OLEADAS
+
+Diseñar una curva de dificultad progresiva.
+
+Primeros 2 minutos:
+
+- Pocos enemigos.
+- Enemigos lentos.
+- Permitir aprender los controles.
+
+Minutos 3 a 5:
+
+- Mayor cantidad de enemigos.
+- Nuevas clases de enemigos.
+- Primera aparición de enemigos especiales.
+
+Minutos 5 a 10:
+
+- Aumento significativo de dificultad.
+- Aparición de jefes.
+- Mayor densidad de enemigos.
+
+Minutos 10 a 15:
+
+- Oleadas numerosas.
+- Enemigos rápidos.
+- Jefes más resistentes.
+- Mayor cantidad de proyectiles.
+
+Minutos 15 a 20:
+
+- Caos máximo.
+- Enemigos especiales.
+- Oleadas de gran dificultad.
+- Jefe final.
+
+Después de los 20 minutos:
+
+- Activar un modo de supervivencia infinita.
+- Aumentar gradualmente la dificultad.
+- Permitir que el jugador intente superar su récord.
+
+La dificultad debe aumentar de manera equilibrada, sin generar situaciones imposibles.
+
+# 18. MENÚ PRINCIPAL
+
+Crear una pantalla inicial atractiva con:
+
+Título:
+
+FERIA SURVIVORS
+
+Subtítulo:
+
+LAS LILIS – CAOS EN LA FERIA
+
+Botones:
+
+- JUGAR.
+- PERSONAJES.
+- MEJORAS.
+- COLECCIÓN.
+- ESTADÍSTICAS.
+- OPCIONES.
+
+El fondo debe mostrar una feria pixel art animada, con puestos, verduras y personajes caminando.
+
+Marcelo y Lili deben aparecer en el menú.
+
+El logo de Las Lilis debe integrarse en el entorno sin deformaciones.
+
+# 19. PANTALLA DE SELECCIÓN DE PERSONAJES
+
+Mostrar tarjetas grandes para Marcelo y Lili.
+
+Cada tarjeta debe incluir:
+
+- Sprite del personaje.
+- Nombre.
+- Habilidad pasiva.
+- Habilidad especial.
+- Estadísticas.
+- Animación de selección.
+
+Permitir seleccionar el personaje antes de comenzar.
+
+# 20. PANTALLA GAME OVER
+
+Cuando el personaje pierde toda su vida:
+
+Mostrar una pantalla de derrota con:
+
+- Animación del personaje.
+- Tiempo sobrevivido.
+- Enemigos eliminados.
+- Nivel máximo alcanzado.
+- Monedas conseguidas.
+- Jefes derrotados.
+- Récord personal.
+
+Botones:
+
+- VOLVER A JUGAR.
+- MEJORAR EL PUESTO.
+- MENÚ PRINCIPAL.
+
+Utilizar humor chileno en los mensajes de derrota.
+
+Ejemplos:
+
+- ¡Te pasaron por encima los carros!
+- ¡Hasta las gaviotas te hicieron pebre!
+- ¡Se acabó la jornada, caserito!
+- ¡La feria estuvo demasiado brígida!
+
+# 21. SONIDO Y MÚSICA
+
+Crear una ambientación sonora original.
+
+Estilo musical:
+
+- Cumbia.
+- Cumbia chilena.
+- Música tropical.
+- Sonidos de feria.
+- Percusión arcade.
+
+Sonidos ambientales:
+
+- Gente conversando.
+- Gritos de vendedores.
+- Carros desplazándose.
+- Gaviotas.
+- Monedas.
+- Explosiones vegetales.
+- Recogida de experiencia.
+
+La música debe ser configurable.
+
+Implementar controles independientes de volumen para música y efectos.
+
+No utilizar grabaciones comerciales protegidas.
+
+# 22. EFECTOS VISUALES
+
+Agregar efectos para hacer que cada combate resulte satisfactorio:
+
+- Partículas de verduras.
+- Explosiones.
+- Ondas expansivas.
+- Pantalla con pequeños impactos.
+- Destellos.
+- Animaciones de daño.
+- Indicadores de daño.
+- Números flotantes.
+- Efectos de congelación y veneno.
+- Animaciones de evolución.
+- Efectos de rareza en cofres.
+
+Evitar saturar excesivamente la pantalla.
+
+La legibilidad debe mantenerse incluso cuando existan muchos enemigos.
+
+# 23. OPTIMIZACIÓN
+
+El juego debe estar optimizado para teléfonos Android de gama media.
+
+Objetivos:
+
+- 60 FPS cuando el dispositivo lo permita.
+- Funcionamiento aceptable a 30 FPS en dispositivos modestos.
+- Carga inicial rápida.
+- Resolución adaptable.
+- Escalado correcto.
+- Gestión eficiente de partículas.
+- Object pooling para enemigos y proyectiles.
+- Limpieza de objetos fuera de pantalla.
+- Evitar fugas de memoria.
+- Guardado automático.
+
+Implementar un límite inteligente de entidades activas.
+
+Cuando existan demasiados enemigos, reducir la frecuencia de actualización de los enemigos lejanos sin afectar la jugabilidad.
+
+Evitar que la acumulación de proyectiles deteriore el rendimiento.
+
+# 24. GUARDADO DE PROGRESO
+
+Utilizar LocalStorage para almacenar:
+
+- Monedas.
+- Personajes desbloqueados.
+- Mejoras permanentes.
+- Armas descubiertas.
+- Récord de supervivencia.
+- Estadísticas.
+- Opciones de sonido.
+- Último personaje seleccionado.
+
+Implementar un sistema de validación de datos guardados y valores predeterminados para evitar errores si el almacenamiento está vacío o corrupto.
+
+El progreso debe mantenerse aunque el usuario cierre el navegador.
+
+# 25. SISTEMA DE LOGROS
+
+Agregar logros desbloqueables.
+
+Ejemplos:
+
+- Primer Día de Feria: sobrevivir 2 minutos.
+- Casero Frecuente: recoger 500 monedas.
+- Feriante Legendario: sobrevivir 10 minutos.
+- Rey de los Tomates: eliminar 500 enemigos con tomates.
+- La Reina del Puesto: completar una partida con Lili.
+- Marcelo Imparable: completar una partida con Marcelo.
+- ¡Cumbia Total!: eliminar 100 enemigos con Cumbia a Todo Volumen.
+- Feria Completa: desbloquear todas las armas.
+
+Mostrar notificaciones cuando se desbloquee un logro.
+
+# 26. EXPERIENCIA DE JUEGO Y BALANCE
+
+Priorizar una experiencia adictiva.
+
+Cada partida debe generar la sensación de que el jugador está constantemente consiguiendo algo.
+
+Incorporar:
+
+- Recompensas frecuentes.
+- Mejoras visibles.
+- Nuevas combinaciones.
+- Evoluciones sorprendentes.
+- Enemigos variados.
+- Jefes memorables.
+- Desbloqueos progresivos.
+- Récords personales.
+
+Evitar que las mejoras sean únicamente incrementos numéricos.
+
+Algunas mejoras deben transformar radicalmente la manera de jugar.
+
+# 27. REQUISITOS DE ENTREGA
+
+Desarrolla el proyecto completo y funcional.
+
+Prioridades de implementación:
+
+FASE 1 – PROTOTIPO JUGABLE
+
+- Menú principal.
+- Selección de personaje.
+- Movimiento.
+- Cámara.
+- Mapa.
+- Enemigos.
+- Ataques automáticos.
+- Joystick virtual.
+- Vida y experiencia.
+- Subida de nivel.
+- Game Over.
+
+FASE 2 – SISTEMAS DE COMBATE
+
+- 12 armas.
+- Mejoras.
+- Proyectiles.
+- Efectos.
+- Objetos pasivos.
+- Habilidades especiales.
+- Jefes.
+
+FASE 3 – PROGRESIÓN
+
+- Evoluciones.
+- Cofres.
+- Monedas.
+- Mejoras permanentes.
+- Logros.
+- Guardado.
+
+FASE 4 – PULIDO
+
+- Pixel art.
+- Animaciones.
+- Música.
+- Efectos.
+- Interfaz.
+- Optimización.
+- Balance de dificultad.
+
+No simular funcionalidades que no estén implementadas.
+
+Si una funcionalidad no puede desarrollarse en una primera iteración, priorizar un sistema funcional y dejar su ampliación preparada en la arquitectura.
+
+# 28. PRUEBAS Y CONTROL DE CALIDAD
+
+Antes de considerar terminado el proyecto, comprobar:
+
+1. El juego inicia correctamente.
+2. El menú funciona.
+3. Marcelo y Lili pueden seleccionarse.
+4. El joystick funciona en pantallas táctiles.
+5. El teclado funciona en escritorio.
+6. El personaje se mueve correctamente.
+7. Los enemigos persiguen al jugador.
+8. Las armas atacan automáticamente.
+9. Los proyectiles causan daño.
+10. La experiencia se recoge correctamente.
+11. La subida de nivel funciona.
+12. Las mejoras modifican realmente las estadísticas.
+13. Los jefes aparecen correctamente.
+14. Las habilidades especiales funcionan.
+15. La partida puede finalizar.
+16. Las monedas se guardan.
+17. Las mejoras permanentes persisten al recargar.
+18. El juego funciona en orientación vertical.
+19. No existen errores críticos en consola.
+20. El rendimiento se mantiene estable durante partidas prolongadas.
+
+# 29. RESULTADO FINAL ESPERADO
+
+Quiero un videojuego con calidad de un pequeño producto indie comercial.
+
+Debe sentirse como un verdadero juego arcade de supervivencia, no como una demostración técnica.
+
+La identidad de Las Lilis debe estar presente en cada detalle:
+
+- Personajes.
+- Armas.
+- Enemigos.
+- Escenario.
+- Música.
+- Humor.
+- Interfaz.
+- Progresión.
+
+La experiencia debe ser divertida desde los primeros 10 segundos y ofrecer suficiente contenido para que el jugador quiera repetir partidas constantemente.
+
+**REGLA FUNDAMENTAL: PRIORIZA SIEMPRE LA JUGABILIDAD REAL SOBRE LAS ANIMACIONES DECORATIVAS O LAS PANTALLAS ESTÁTICAS.**
+
+Comienza implementando una primera versión funcional completa de la FASE 1. Después continúa integrando las siguientes fases sin eliminar funcionalidades que ya estén operativas.
+
+Entrega todos los archivos necesarios, con instrucciones claras para ejecutar y publicar el juego mediante GitHub Pages o Netlify.
+
+# **Diseño conceptual del videojuego**
+
+Para que puedas imaginar cómo debería sentirse el resultado, estas son algunas referencias visuales de los componentes principales.
+
+## **1. El campo de batalla: la feria de Avenida Argentina**
+
+[Canvasvid — AI Explainer Video Generator | Make Explainer Videos in Minutes](https://images.openai.com/static-rsc-4/MC6fLwas9lcBlm7-6rGRO78jjWzyipz1L5Oa3vrIXQFEmD4JaE-pfbFiLGQiqJhHcZC-gUmY-Ixlut_3FxmHG6rya1YSq5PcdQJkn3OCqaDCIRttxulN9JqxN5vuUkeAYwEO1rhXnnX4quCiXgLIZbyR2H8dDNJThnrTGpkq4Vg?purpose=inline)
+
+[PixelPatch Emporium by 16Bit DerNDer | Mistcharter Maps](https://images.openai.com/static-rsc-4/pWnZKWT4AJ9Ray2McWP-Mv7XLMLzUdoBHZPRFXjKCM6u-43Ql-S-0zs7znd6iGIaFPqldUEhXSyPCFbzsvy-tPwV7-iP9dJ0u3JNm3Ebay7JEonuJXxeJZmjBXlcYF99zKsnAyt8QcOe4nf4b85F-LfjNTFksl5vKv8mzvNDJrA?purpose=inline)
+
+[Solaria: Marketplace Tileset by Jamie Brownhill](https://images.openai.com/static-rsc-4/nV2eTEfrHYcOYjk8zmKQj3-_aRnimITHlerwBEO9oGiL8HQ5_0z565yLroNSsiMlMEqcy11EFYhHfr6w9K7wbfaZYvweP1fVbEnUaSs8WqeKVIloMRkRpmAiuwOzPP4rAG72fAruCAmy860HFP5UoNqGiRkzoZLx2FG0Vm7aJZg?purpose=inline)
+
+12
+
+La feria debe ser reconocible, pero también funcionar como un escenario de combate. Los puestos, cajones y pasillos sirven para dar personalidad al mapa.
+
+## **2. Armas y ataques especiales**
+
+[Free Vectors | explosion pixel art](https://images.openai.com/static-rsc-4/qC-e8EgRlrk3Quykc8Ej-0n6vFw5k8liUVEmgIT5IMcBH4vQw7IjLQVc7lmiZsaqyKmh3vdaiiqlmFRf8VfUshovRpkBxuiwkybu20PFs0r5jMLVaXW1iysnDbSSLtCjd4A8-7LTfX7iVou-5sU6Gu3aZqxX5Rr2gLDyTr0f0XM?purpose=inline)
+
+**Tormenta de tomates**
+
+Explosiones en cadena y proyectiles múltiples.
+
+[pixel_vegetables_retro_games](https://images.openai.com/static-rsc-4/J-js9YUllN0ZAJ9WNHnQ9OeWqrXz-6ALRbRgs3-trNutz742EIYgjCRsKDQT2nQqyJKLNcmWlmkfZsf1Za1PidGyx8Emf__qbEv8qX1o0IzdbPidRtToNFD3vgRs7O-re9HzjT8b_zbWYiuRuTg5aCsh0DF9NCtCRT2dgrWEOG_S-263ZXRGWsaiEbCOD0EX?purpose=inline)
+
+**Fortaleza verde**
+
+Hojas giratorias que protegen al personaje.
+
+[Vampire Survivors Garlic: Complete Weapon Guide & Strategies](https://images.openai.com/static-rsc-4/C_DYDdyvVZGgadw3IR0G02z2oDVzXHOoWLZBprxI2VeoSMSc8CnXdyV8UkIHtHn1ojmJC1QCMmnctPyhwy3wdxqPFrLp2l8oaFOCfUJhDmoBriHjtFTcOkVqLKGD_RMdUB7xGheUHExkqc2iAK4gqPdAPztO9Jklc5i-U7VResM?purpose=inline)
+
+**Apocalipsis de ajo**
+
+Nubes tóxicas y explosiones.
+
+[Beats for Indie Games | Royalty-Free](https://images.openai.com/static-rsc-4/USYURq1xUDnX21YuWdcaFOjB0U9Qewg7pbenjw5zgKr8fISCGZt4dwU94J9gswu0_15K_oP_7bmbNc5krQlnJGGgkKithf2UXSeFLnn4g82ulFkGEmxKvP8WuHz4sKv0zkf8udJC1s_zDkE-jWOC9zNjcBta-udHalEP4Hqw6_M?purpose=inline)
+
+**Cumbia a todo volumen**
+
+El ataque definitivo que despeja la pantalla.
+
+## **3. Progresión y mejoras**
+
+[Vampire Survivors Beginner’s Guide: Tips, Tricks & Strategies to Become the Ultimate Vampire Hunter - Level Winner](https://images.openai.com/static-rsc-4/arBxX0AJ2Zzzk-bOPfZWgX_OHFzS3hFX3C4M0oJyhzATIwSYG-IHtHcUdHlQCKnbEPi9aOHm85HVYK9Vs0SSH8kKE6Yx0K2ygoUakFBlLp0EJZ1e0Q5UvYPNUyOEabtbBYy1gCQHdpMqe3em3AhmzREZU8sOAG4ybsu3Wsej45Y?purpose=inline)
+
+[Vampire Survivors Best PowerUps - Priority & Guide](https://images.openai.com/static-rsc-4/DOnyn-j2IcULWDaRYfS1A1-Uhq_0XfD5nBP_rsTDJj_7ac5qQZnAFb4Ky5BcGiJK3EoIeEUyX7OX1ZwZLZvcpRqpzTZilGGZ7Ifxw_bCLK1tos7udLM5zTvZhGgzqOf-OdNopGFIPmYO2nAkbujYFSF1Q9OTxCwitsRO3TCE-cw?purpose=inline)
+
+[Turn-based RPG Arco announced for consoles, PC - Gematsu](https://images.openai.com/static-rsc-4/FuTLBhZ1spjvUGJTptjxoLlrzAJ9ZSx6c5xd87tJgcRab3oENU4S2DV3DaTjxHV2dw-14jyDGW2CTzs1qnbNZxNwZE2cPIRdVYxrRSwbfIScCmt1e_6X-cn6IM2_IlvYQXwLtxAvmOqMMqN5uwA9wmdUZZyqF-K_NJOT86bbv8w?purpose=inline)
+
+10
+
+Una característica fundamental es que cada partida debe permitir mejorar el puesto, incluso cuando Marcelo o Lili pierdan.
+
+# **Mis 5 recomendaciones para mejorar el proyecto**
+
+Hay algunas decisiones de diseño que considero especialmente importantes para que Feria Survivors no termine siendo solamente una copia temática de Vampire Survivors.
+
+**1. Que Marcelo y Lili jueguen diferente.** No basta con cambiar el sprite. Sus habilidades y estadísticas deben provocar estrategias distintas.
+
+**2. Que las armas evolucionen visualmente.** Una papa normal debería convertirse en un enorme meteorito de papa. La evolución tiene que sorprender.
+
+**3. Introducir eventos aleatorios de feria.** Por ejemplo, una oferta de tomates provoca una lluvia de tomates; un camión llega y deja caer monedas; una bandada de gaviotas roba los cristales de experiencia.
+
+**4. Incorporar personajes y referencias locales.** Los cerros de Valparaíso, las gaviotas, los carros y los caseros deben formar parte de la personalidad del juego.
+
+**5. Darle importancia al metajuego.** El puesto Las Lilis podría comenzar siendo un pequeño puesto y transformarse gradualmente en una feria gigantesca a medida que se desbloquean mejoras.
+
+## **Una característica adicional que incorporaría**
+
+[Agriculture PS4 & PS5 (English)](https://images.openai.com/static-rsc-4/fFlNzzwoSn2ZCEosz9HwolbtnfIOrLrntscb2r6WTEWsEA0vprz0yg2NW6ZtHayCvP2Xdc-gCCbyZZ65MZHJ5dQ2fGilH7Pw50Jz3mq7EAjdhNsRQRso7J83eInIyWHsU8MEhMHnqRH9LTqvYSi4AsKoJJKQqLTtMa8EKXJZby8?purpose=inline)
+
+[store.playstation.com](https://store.playstation.com/en-th/product/UP2005-PPSA15400_00-AGRICULTURE00000?utm_source=chatgpt.com)
+
+**El puesto evoluciona contigo**
+
+Al regresar de cada partida, el jugador puede invertir sus monedas para transformar visualmente Las Lilis:
+
+- Nivel 1: pequeño puesto de madera.
+- Nivel 2: toldo colorido y más cajones.
+- Nivel 3: puesto ampliado con más verduras.
+- Nivel 4: iluminación, letreros y decoración.
+- Nivel 5: puesto legendario de Las Lilis.
+
+Esto agrega un segundo objetivo: no solamente sobrevivir, sino construir el puesto más grande y poderoso de la feria.
+
+**Mi recomendación técnica final:** Phaser 3 es mi primera elección para este proyecto. Es 2D, tiene muy buen soporte para juegos móviles, físicas, cámaras, animaciones y controles táctiles. Además, permite publicar el juego como sitio estático en GitHub Pages sin necesitar un servidor.
+
+La combinación de supervivencia roguelite, humor chileno, armas vegetales y evolución del puesto tiene muchísimo potencial para convertirse en uno de los juegos más entretenidos del universo Las Lilis.

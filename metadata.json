@@ -1,0 +1,6 @@
+{
+  "name": "Feria Survivors: Las Lilis",
+  "description": "Videojuego 2D survival roguelite pixel art 16-bit ambientado en la feria libre de Avenida Argentina, Valparaíso. Defiende el puesto de Las Lilis con Marcelo y Lili usando armas vegetales, evoluciones y Cumbia a Todo Volumen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

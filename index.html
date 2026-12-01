@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          var src = (event && event.filename) || '';
+          var stack = (event && event.error && event.error.stack) || '';
+          if (src.indexOf('chrome-extension://') === 0 || stack.indexOf('chrome-extension://') !== -1) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+    <title>Feria Survivors: Las Lilis — Caos en la Feria</title>
+    <meta name="description" content="Sobrevive al domingo más caótico en la feria libre de Avenida Argentina, Valparaíso. Controla a Marcelo o Lili, evoluciona armas vegetales y desata Cumbia a Todo Volumen." />
+    <meta property="og:title" content="Feria Survivors: Las Lilis — Caos en la Feria" />
+    <meta property="og:description" content="Survival roguelite 16-bit en la feria de Valparaíso con Marcelo y Lili, 12 armas evolutivas, jefes y mejoras permanentes del puesto Las Lilis." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#121814] text-[#f5f3e7] overflow-hidden select-none touch-none" data-state="title">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
